@@ -332,3 +332,4 @@ To test the booking flow:
 - Inspect `window.bookingResults` for completed bookings.
 
 ---
+\n<!-- commit-marker 001 2025-01-02T04:35:59Z -->
