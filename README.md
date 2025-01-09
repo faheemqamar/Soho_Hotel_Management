@@ -357,3 +357,4 @@ To test the booking flow:
 \n<!-- commit-marker 023 2025-01-08T18:29:52Z -->
 \n<!-- commit-marker 024 2025-01-08T21:31:49Z -->
 \n<!-- commit-marker 025 2025-01-09T01:55:00Z -->
+\n<!-- commit-marker 026 2025-01-09T15:40:32Z -->
